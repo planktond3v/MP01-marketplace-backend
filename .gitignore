@@ -1,0 +1,20 @@
+# Binaries
+/bin/
+marketplace-backend
+*.exe
+
+# Test & coverage
+coverage.out
+coverage.html
+*.test
+
+# Env
+.env
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# DB
+*.db
